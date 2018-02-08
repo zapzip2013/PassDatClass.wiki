@@ -11,5 +11,5 @@
 5. As a Teaching Assistant, I want to help students learn even though I am an awful TA so that I am able to make money since I am an international student.
 
 ### Class Diagram:
-![alt text](https://raw.githubusercontent.com/zapzip2013/master/PassDatClass/Main2.png)
+![alt text](https://github.com/zapzip2013/PassDatClass/raw/master/Main2.jpg)
 
