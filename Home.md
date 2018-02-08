@@ -12,4 +12,9 @@
 
 ### Class Diagram:
 ![alt text](https://github.com/zapzip2013/PassDatClass/raw/master/Main2.jpg)
-
+1. The user is just a future feature not implemented but already thought about local capabilities
+2. Tutor handles all the information related with him in order to be stored by an instance of Course and contains the methods to request a change and finally edit it if it's allowed.
+3. Course acts as a container of the properties of a course and all the tutors related.
+4. Search accepts several terms and it will generate the query to finally generate one course corresponding to that.
+5. Sorted contains the criteria for sorting
+6. SQL Interact acts as "middle layer", so all the classes when they want to interact with the DB they will give the SQL sentence to this class and then this class will return the result of the query. This class will not process the outputs.
