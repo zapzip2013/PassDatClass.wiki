@@ -9,3 +9,7 @@
 3. As a grad student, I want to market my tutoring services for others to use. I also want to allow payment options. 
 4. As an undergrad, I want a really easy way to contact tutors at my school. 
 5. As a Teaching Assistant, I want to help students learn even though I am an awful TA so that I am able to make money since I am an international student.
+
+### Class Diagram:
+![alt text](https://raw.githubusercontent.com/zapzip2013/PassDatClass/Main2.png)
+
