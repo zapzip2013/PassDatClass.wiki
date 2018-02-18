@@ -25,3 +25,8 @@
 
 ### Roadmap
 ![](https://github.com/zapzip2013/PassDatClass/blob/master/Screen%20Shot%202018-02-18%20at%203.51.57%20PM.png?raw=true)
+
+### Group Pairings
+Jordan Mussman & Bradley Close
+Tyree Lewis & Daniel Gibney
+Jose Torres & Alexander Holmstock
