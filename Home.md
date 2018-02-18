@@ -18,3 +18,7 @@
 4. Search accepts several terms and it will generate the query to finally generate one course corresponding to that.
 5. Sorted contains the criteria for sorting
 6. SQL Interact acts as "middle layer", so all the classes when they want to interact with the DB they will give the SQL sentence to this class and then this class will return the result of the query. This class will not process the outputs.
+
+###Sprint Backlog
+![](https://github.com/zapzip2013/PassDatClass/blob/master/Screen%20Shot%202018-02-18%20at%203.42.23%20PM.png?raw=true)
+![](https://github.com/zapzip2013/PassDatClass/blob/master/Screen%20Shot%202018-02-18%20at%203.42.42%20PM.png?raw=true)
