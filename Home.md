@@ -28,7 +28,7 @@ Our backlog can be found on our dynamic Google sheet at https://docs.google.com/
 ### Roadmap
 ![](https://github.com/zapzip2013/PassDatClass/blob/master/Screen%20Shot%202018-02-18%20at%203.51.57%20PM.png?raw=true)
 
-### Group Pairings
-1. Jordan Mussman & Bradley Close
+### Group Pairings (Current)
+1. Alexander Holmstock & Bradley Close
 2. Tyree Lewis & Daniel Gibney
-3. Jose Torres & Alexander Holmstock
+3. Jose Torres & Jordan Mussman
