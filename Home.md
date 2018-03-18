@@ -26,7 +26,7 @@
 Our backlog can be found on our dynamic Google sheet at https://docs.google.com/spreadsheets/d/1xJIgh8_jW7Uk2SnDxheHH9KZo9QVmF8Y23Vtf3s8XU0/edit?usp=sharing
 
 ### Roadmap
-![](https://imgur.com/RMkAqpH)
+![](https://i.imgur.com/RMkAqpH.png)
 
 ### Group Pairings (Current)
 1. Alexander Holmstock & Bradley Close
