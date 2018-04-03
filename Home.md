@@ -29,6 +29,6 @@ Our backlog can be found on our dynamic Google sheet at https://docs.google.com/
 ![](https://i.imgur.com/RMkAqpH.png)
 
 ### Group Pairings (Current)
-1. Alexander Holmstock & Bradley Close
+1. Alexander Holmstock & Jordan Mussman
 2. Tyree Lewis & Daniel Gibney
-3. Jose Torres & Jordan Mussman
+3. Jose Torres & Bradley Close
