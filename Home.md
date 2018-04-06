@@ -1,15 +1,15 @@
 # Welcome to the PassDatClass wiki!
 
-### Meeting Times are *Sunday from 3:00pm to 4:00pm on campus*.
+### Meeting Times are Sundays from 3:00 pm to 5:00 pm in Strozier Library.
 
 ### User Stories:
 
 1. As a student (end user), I want to pick my grades up from a very low GPA (1.6) so that I am able to graduate, get a good job and achieve success as I define it.
 2. As a tutor (end user), I want to advertise my successful tutoring methods and services so that I can provide academic assistance to struggling students while also getting paid.
 3. As a grad student, I want to market my tutoring services for others to use. I also want to allow payment options. 
-4. As an undergrad, I want a really easy way to contact tutors at my school. 
+4. As an undergrad, I want a really easy way to contact tutors at my school through email, text, or a phone call. 
 5. As a Teaching Assistant, I want to help students learn even though I am an awful TA so that I am able to make money since I am an international student.
-6. As a tutor, I want to my contact information to only be seen by those who need it so I am able to know my personal information is safe. 
+6. As a tutor, I want to my contact information to be secured so I am the only user able to edit my personal information.
 7. As a user, I want the app to seem user-friendly so I am able to navigate the app easily.
 
 
@@ -23,7 +23,7 @@
 6. SQL Interact acts as "middle layer", so all the classes when they want to interact with the DB they will give the SQL sentence to this class and then this class will return the result of the query. This class will not process the outputs.
 
 ### Sprint Backlog
-Our backlog can be found on our dynamic Google sheet at https://docs.google.com/spreadsheets/d/1xJIgh8_jW7Uk2SnDxheHH9KZo9QVmF8Y23Vtf3s8XU0/edit?usp=sharing
+Our backlog can be found on our real-time Google Sheet at https://docs.google.com/spreadsheets/d/1xJIgh8_jW7Uk2SnDxheHH9KZo9QVmF8Y23Vtf3s8XU0/edit?usp=sharing
 
 ### Roadmap
 ![](https://i.imgur.com/RMkAqpH.png)
