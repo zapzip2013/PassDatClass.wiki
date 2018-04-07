@@ -8,9 +8,8 @@
 2. As a tutor (end user), I want to advertise my successful tutoring methods and services so that I can provide academic assistance to struggling students while also getting paid.
 3. As a grad student, I want to market my tutoring services for others to use. I also want to allow payment options. 
 4. As an undergrad, I want a really easy way to contact tutors at my school through email, text, or a phone call. 
-5. As a Teaching Assistant, I want to help students learn even though I am an awful TA so that I am able to make money since I am an international student.
-6. As a tutor, I want to my contact information to be secured so I am the only user able to edit my personal information.
-7. As a user, I want the app to seem user-friendly so I am able to navigate the app easily.
+5. As a tutor, I want to my contact information to be secured so I am the only user able to edit my personal information.
+6. As a user, I want the app to seem user-friendly so I am able to navigate the app easily.
 
 
 ### Class Diagram:
@@ -29,6 +28,6 @@ Our backlog can be found on our real-time Google Sheet at https://docs.google.co
 ![](https://i.imgur.com/RMkAqpH.png)
 
 ### Group Pairings (Current)
-1. Alexander Holmstock & Jordan Mussman
-2. Tyree Lewis & Daniel Gibney
-3. Jose Torres & Bradley Close
+1. Jordan Mussman & Tyree Lewis
+2. Alex Holmstock & Jose Torres
+3. Daniel Gibney & Bradley Close
