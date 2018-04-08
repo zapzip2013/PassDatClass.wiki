@@ -6,10 +6,10 @@
 
 1. As a student (end user), I want to pick my grades up from a very low GPA (1.6) so that I am able to graduate, get a good job and achieve success as I define it.
 2. As a tutor (end user), I want to advertise my successful tutoring methods and services so that I can provide academic assistance to struggling students while also getting paid.
-3. As a grad student, I want to market my tutoring services for others to use. I also want to allow payment options. 
-4. As an undergrad, I want a really easy way to contact tutors at my school through email, text, or a phone call. 
-5. As a tutor, I want to my contact information to be secured so I am the only user able to edit my personal information.
-6. As a user, I want the app to seem user-friendly so I am able to navigate the app easily.
+3. As a grad student (end user), I want to market my tutoring services for others to use.
+4. As an undergrad (end user), I want a really easy way to find and contact tutors at my school through email, text, or a phone call. 
+5. As a tutor (end user), I want to my contact information to be secured so I am the only user able to edit my personal information.
+6. As a user (end user), I want the app to be user-friendly so I am able to navigate the app easily without having to learn it.
 
 
 ### Class Diagram:
